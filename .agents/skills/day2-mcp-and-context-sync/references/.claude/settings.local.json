@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills:*)",
+      "mcp__claude_ai_Slack__slack_search_channels",
+      "mcp__claude_ai_Slack__slack_read_channel",
+      "Bash(claude mcp:*)",
+      "Bash(/mcp:*)",
+      "mcp__notion__notion-search",
+      "mcp__plugin_linear_linear__list_issues",
+      "mcp__claude_ai_Google_Calendar__gcal_list_events",
+      "mcp__claude_ai_Gmail__gmail_search_messages",
+      "mcp__plugin_linear_linear__list_teams",
+      "mcp__claude_ai_Gmail__gmail_get_profile",
+      "mcp__claude_ai_Google_Calendar__gcal_get_event",
+      "mcp__plugin_linear_linear__get_issue"
+    ]
+  }
+}
